@@ -240,6 +240,9 @@ Dado el bajo consumo de cómputo (`< 0,001 CU` por corrida) y el impacto directo
 │   ├── input_schema.json                # Esquema de validación de parámetros de entrada
 |   └── output_schema.json               # Esquema de definición de resultados
 ├── docs/
+    ├── Shein_ETL.ipynb                  # Limpieza y homologación de datos de
+    ├── Telas_ETL_v3.ipynb               # Limpieza NLP y filtrado IQR de telas
+    ├── capstone_estadisticas.ipynb      # EDA, correlaciones y entrenamiento
 │   └── flujo.png                        # Captura del flujo conectado en Make.com
 ├── modelos/
 │   └── modelo_costos_camisa.joblib      # Pipeline entrenado (Random Forest + TargetEncoder)
